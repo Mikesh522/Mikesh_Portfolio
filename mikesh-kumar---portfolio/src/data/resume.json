@@ -1,0 +1,161 @@
+{
+  "basics": {
+    "name": "Mikesh Kumar",
+    "label": "Java Backend Developer",
+    "email": "mikeshkumar522@gmail.com",
+    "phone": "+91-9162988224",
+    "summary": "Java Backend Developer with 3 years of experience in building scalable, high-performance backend solutions. Proficient in Java, Spring Boot, Hibernate, RESTful APIs, and Microservices. Expertise in Spring Security, JWT Authentication, and asynchronous processing with Kafka.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "countryCode": "IN",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Mikesh522",
+        "url": "https://github.com/Mikesh522"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "Mikesh Kumar",
+        "url": "https://www.linkedin.com/in/mikesh-kumar-a14498347/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "HCLTech",
+      "position": "Java Backend Developer",
+      "startDate": "2022-12",
+      "endDate": "Present",
+      "summary": "",
+      "highlights": [
+        "Built and maintained Java 8+ Spring Boot Microservices for Britebill, improving billing accuracy and enabling real time billing for 100k+ users.",
+        "Integrated Apache Kafka for event-driven microservices, reducing inter-service latency by 25% and improving reliability.",
+        "Automated deployments using Docker, Kubernetes, and Terraform, improving deployment speed by 50%.",
+        "Implemented Spring Security, JWT, and OAuth2 authentication, reducing unauthorized access attempts by 60%.",
+        "Spearheaded code refactoring initiatives to enhance maintainability, reducing technical debt by 35%.",
+        "Improved backend stability by implementing global exception handling, rate limiting, and caching strategies, reducing system crashes by 40%.",
+        "Collaborated in Agile methodologies using Jira for sprint planning, daily stand-ups, and retrospectives.",
+        "Conducted comprehensive unit testing (JUnit, Mockito) achieving 95% test coverage, reducing post-production bugs by 90%.",
+        "Documented APIs, code structures, and best practices, improving developer onboarding by 25%."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "S-Connect",
+      "description": "Technologies used: Java, Spring Boot, Hibernate, Spring Security, REST API, MySQL, Apache Kafka, Kubernetes",
+      "highlights": [
+        "Implemented profile management & authentication for users with secure JWT-based authorization.",
+        "Designed subscription-based plans for owners, tenants, and buyers, boosting revenue by 30%.",
+        "Integrated end-to-end legal verification services to ensure property compliance and fraud prevention.",
+        "Implemented Redis caching for high-speed data retrieval, reducing API response times by 40%.",
+        "Utilized Kafka for real-time notifications and messaging, improving communication speed by 25%."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Panjab University, Chandigarh",
+      "area": "Electronics and Communication Engineering (ECE)",
+      "studyType": "Bachelor of Engineering",
+      "startDate": "2016-07",
+      "endDate": "2020-06"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "keywords": ["Java 8+", "Streams", "Lambdas", "Functional Interface"]
+    },
+    {
+      "name": "Frameworks",
+      "keywords": ["Spring Boot", "Spring MVC", "Spring Data JPA", "Hibernate", "REST API", "Microservices"]
+    },
+    {
+      "name": "Databases & ORM",
+      "keywords": ["MySQL", "Hibernate"]
+    },
+    {
+      "name": "Messaging & APIs",
+      "keywords": ["Kafka", "RESTful Services", "Inter-service Communication (REST, Async Messaging)"]
+    },
+    {
+      "name": "DevOps & Cloud",
+      "keywords": ["Docker", "Kubernetes", "AWS", "Jenkins", "CI/CD Pipelines"]
+    },
+    {
+      "name": "Testing & Quality",
+      "keywords": ["Junit 5", "Mockito", "Integration Testing", "Code Reviews", "Debugging", "Refactoring", "Agile/Scrum"]
+    },
+    {
+      "name": "API Documentation",
+      "keywords": ["Postman", "Swagger"]
+    },
+    {
+      "name": "Concepts",
+      "keywords": ["OOPs", "Data Structures & Algorithms", "Exception Handling", "Multithreading"]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Reduced Inter-service Latency",
+      "metric": "25%",
+      "context": "Integrated Apache Kafka for event-driven microservices"
+    },
+    {
+      "title": "Improved Deployment Speed",
+      "metric": "50%",
+      "context": "Automated deployments using Docker, Kubernetes, and Terraform"
+    },
+    {
+      "title": "Reduced Unauthorized Access",
+      "metric": "60%",
+      "context": "Implemented Spring Security, JWT, and OAuth2 authentication"
+    },
+    {
+      "title": "Reduced Technical Debt",
+      "metric": "35%",
+      "context": "Spearheaded code refactoring initiatives"
+    },
+    {
+      "title": "Reduced System Crashes",
+      "metric": "40%",
+      "context": "Implemented global exception handling, rate limiting, and caching"
+    },
+    {
+      "title": "Test Coverage",
+      "metric": "95%",
+      "context": "Conducted comprehensive unit testing (JUnit, Mockito)"
+    },
+    {
+      "title": "Reduced Post-production Bugs",
+      "metric": "90%",
+      "context": "Achieved via 95% test coverage"
+    },
+    {
+      "title": "Improved Developer Onboarding",
+      "metric": "25%",
+      "context": "Documented APIs, code structures, and best practices"
+    },
+    {
+      "title": "Boosted Revenue",
+      "metric": "30%",
+      "context": "Designed subscription-based plans for S-Connect"
+    },
+    {
+      "title": "Reduced API Response Times",
+      "metric": "40%",
+      "context": "Implemented Redis caching for S-Connect"
+    },
+    {
+      "title": "Improved Communication Speed",
+      "metric": "25%",
+      "context": "Utilized Kafka for real-time notifications in S-Connect"
+    }
+  ]
+}
